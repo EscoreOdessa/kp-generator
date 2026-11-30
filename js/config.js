@@ -1,6 +1,8 @@
 // config.js — одноразові налаштування. Дивись README.md, розділ
 // "Google Cloud / Sheets API" — як отримати GOOGLE_API_KEY.
 window.KP_CONFIG = {
+  //збій - true, норма - false
+  DEMO_OUTAGE: false,
   // Ключ Google Cloud API з увімкненим Google Sheets API (лише читання).
   // Той самий проєкт можна перевикористати з ses-calculator (там уже є
   // ключ для Maps API) — просто увімкни там ще й "Google Sheets API".
