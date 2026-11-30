@@ -212,6 +212,10 @@
     btn.disabled = true;
     setStatus("Обробка...");
     try {
+      if (window.KP_CPNFIG && window.KP_CONFIG.DEMO_OUTAGE) {
+        await new Promise(r => setTimeout(r, 1500));
+        throw new Error("Не вдалося отримати дані з таблиці. Спробуйте пізніше")
+      } 
       const sheetUrl = document.getElementById("in-sheet-url").value.trim();
       if (!sheetUrl) {
         throw new Error("Вкажіть посилання на Google Sheet з розрахунком.");
